@@ -1,0 +1,35 @@
+{
+  "checks": [
+    {
+      "name": "stapleVsPriceCorrelation",
+      "value": -0.49,
+      "rule": "<= -0.2",
+      "passed": true
+    },
+    {
+      "name": "priceInsideCategoryRange",
+      "value": 0,
+      "rule": "0 SKUs outside range",
+      "passed": true
+    },
+    {
+      "name": "topStaplesInTopPriceDecile",
+      "value": 0.0,
+      "rule": "<= 0.10",
+      "passed": true
+    },
+    {
+      "name": "globalPriceBounds",
+      "value": 0,
+      "rule": "all prices in [1.0, 300.0]",
+      "passed": true
+    },
+    {
+      "name": "withinThirdCategoryOrdering",
+      "value": -0.982,
+      "rule": "<= -0.2",
+      "passed": true
+    }
+  ],
+  "allPassed": true
+}

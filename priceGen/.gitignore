@@ -1,0 +1,12 @@
+# secrets
+utils/.env
+.env
+
+# data and generated outputs
+data/
+outputs/pricedData.parquet
+
+# python
+__pycache__/
+*.pyc
+.venv/

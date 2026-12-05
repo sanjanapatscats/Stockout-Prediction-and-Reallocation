@@ -1,0 +1,11 @@
+productId,secondCategoryId,archetype,priceTier,categoryRangeCny,basePriceCny
+22,64,dairy,low,4.0 - 8.2,4.7
+246,64,dairy,low,4.0 - 8.2,5.5
+668,71,fruitsAndVegetables,low,3.0 - 7.1,5.9
+175,61,dairy,low,4.0 - 8.2,5.9
+784,61,dairy,low,4.0 - 8.2,5.9
+29,28,bakeryAndBreakfast,low,5.0 - 9.1,8.6
+194,80,fruitsAndVegetables,mid,7.1 - 16.9,10.6
+423,25,bakeryAndBreakfast,mid,9.1 - 16.5,12.0
+153,69,readyToCook,low,10.0 - 16.5,12.4
+139,15,readyToCook,high,27.3 - 45.0,33.4

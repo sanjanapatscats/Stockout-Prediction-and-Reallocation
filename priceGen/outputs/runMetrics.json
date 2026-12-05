@@ -1,0 +1,17 @@
+{
+  "nSkus": 865,
+  "nFirstCategories": 32,
+  "nSecondCategories": 84,
+  "firstLevelFallbacks": 0,
+  "secondLevelFallbacks": 0,
+  "llm": {
+    "model": "gpt-4o-mini",
+    "nCalls": 2,
+    "promptTokens": 3823,
+    "completionTokens": 2913
+  },
+  "discount": {
+    "rowsWithDiscountAboveOne": 34,
+    "totalRows": 4850000
+  }
+}
