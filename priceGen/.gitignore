@@ -1,0 +1,14 @@
+# secrets
+utils/.env
+.env
+
+# data and generated outputs
+data/
+outputs/
+testData/
+testOutputs/
+
+# python
+__pycache__/
+*.pyc
+.venv/

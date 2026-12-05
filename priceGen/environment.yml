@@ -1,0 +1,12 @@
+name: freshRetailPricing
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pandas
+  - numpy
+  - pyarrow
+  - pip
+  - pip:
+      - openai
+      - datasets
