@@ -1,0 +1,3 @@
+model,AIC,BIC,log_likelihood
+Poisson,348050.1,348392.3,-173987.0
+NBD,207088.4,207439.7,-103505.2
