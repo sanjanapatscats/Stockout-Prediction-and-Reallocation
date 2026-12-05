@@ -1,0 +1,838 @@
+{
+  "first": {
+    "0": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.8,
+      "usedFallback": false
+    },
+    "1": {
+      "archetype": "dairy",
+      "confidence": 0.6,
+      "usedFallback": false
+    },
+    "2": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "3": {
+      "archetype": "readyToCook",
+      "confidence": 0.7,
+      "usedFallback": false
+    },
+    "4": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.9,
+      "usedFallback": false
+    },
+    "5": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.7,
+      "usedFallback": false
+    },
+    "6": {
+      "archetype": "meat",
+      "confidence": 0.8,
+      "usedFallback": false
+    },
+    "7": {
+      "archetype": "poultry",
+      "confidence": 0.6,
+      "usedFallback": false
+    },
+    "8": {
+      "archetype": "seafood",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "9": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false
+    },
+    "10": {
+      "archetype": "dairy",
+      "confidence": 0.7,
+      "usedFallback": false
+    },
+    "11": {
+      "archetype": "tofuAndPlantProtein",
+      "confidence": 0.6,
+      "usedFallback": false
+    },
+    "12": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "13": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false
+    },
+    "14": {
+      "archetype": "dairy",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "15": {
+      "archetype": "readyToCook",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "16": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.9,
+      "usedFallback": false
+    },
+    "17": {
+      "archetype": "meat",
+      "confidence": 0.6,
+      "usedFallback": false
+    },
+    "18": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.7,
+      "usedFallback": false
+    },
+    "19": {
+      "archetype": "other",
+      "confidence": 0.3,
+      "usedFallback": false
+    },
+    "20": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.8,
+      "usedFallback": false
+    },
+    "21": {
+      "archetype": "dairy",
+      "confidence": 0.7,
+      "usedFallback": false
+    },
+    "22": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "23": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false
+    },
+    "24": {
+      "archetype": "readyToCook",
+      "confidence": 0.6,
+      "usedFallback": false
+    },
+    "25": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.8,
+      "usedFallback": false
+    },
+    "26": {
+      "archetype": "other",
+      "confidence": 0.3,
+      "usedFallback": false
+    },
+    "27": {
+      "archetype": "readyToCook",
+      "confidence": 0.5,
+      "usedFallback": false
+    },
+    "28": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false
+    },
+    "29": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false
+    },
+    "30": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false
+    },
+    "31": {
+      "archetype": "dairy",
+      "confidence": 0.6,
+      "usedFallback": false
+    }
+  },
+  "second": {
+    "0": {
+      "archetype": "readyToCook",
+      "confidence": 0.85,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 16.5,
+      "priceHighCny": 27.3
+    },
+    "1": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "2": {
+      "archetype": "dairy",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 17.0,
+      "priceHighCny": 35.0
+    },
+    "3": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "4": {
+      "archetype": "meat",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 22.6,
+      "priceHighCny": 42.5
+    },
+    "5": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "6": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "7": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "8": {
+      "archetype": "seafood",
+      "confidence": 0.8,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 24.7
+    },
+    "9": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 10.0,
+      "priceHighCny": 20.0
+    },
+    "10": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "11": {
+      "archetype": "readyToCook",
+      "confidence": 0.75,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 16.5,
+      "priceHighCny": 27.3
+    },
+    "12": {
+      "archetype": "readyToCook",
+      "confidence": 0.65,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 27.3,
+      "priceHighCny": 45.0
+    },
+    "13": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "14": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 10.0,
+      "priceHighCny": 20.0
+    },
+    "15": {
+      "archetype": "readyToCook",
+      "confidence": 0.55,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 27.3,
+      "priceHighCny": 45.0
+    },
+    "16": {
+      "archetype": "poultry",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 21.4,
+      "priceHighCny": 35.0
+    },
+    "17": {
+      "archetype": "poultry",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 8.0,
+      "priceHighCny": 13.1
+    },
+    "18": {
+      "archetype": "other",
+      "confidence": 0.3,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 20.0,
+      "priceHighCny": 40.0
+    },
+    "19": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "20": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "21": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "22": {
+      "archetype": "readyToCook",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 16.5,
+      "priceHighCny": 27.3
+    },
+    "23": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 10.0,
+      "priceHighCny": 20.0
+    },
+    "24": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "25": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 9.1,
+      "priceHighCny": 16.5
+    },
+    "26": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.85,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.5,
+      "priceHighCny": 30.0
+    },
+    "27": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 9.1
+    },
+    "28": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.95,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 9.1
+    },
+    "29": {
+      "archetype": "seafood",
+      "confidence": 0.75,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 60.8,
+      "priceHighCny": 150.0
+    },
+    "30": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 20.0,
+      "priceHighCny": 40.0
+    },
+    "31": {
+      "archetype": "tofuAndPlantProtein",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 2.0,
+      "priceHighCny": 3.6
+    },
+    "32": {
+      "archetype": "meat",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 12.0,
+      "priceHighCny": 22.6
+    },
+    "33": {
+      "archetype": "dairy",
+      "confidence": 0.8,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 8.2,
+      "priceHighCny": 17.0
+    },
+    "34": {
+      "archetype": "other",
+      "confidence": 0.3,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 20.0,
+      "priceHighCny": 40.0
+    },
+    "35": {
+      "archetype": "tofuAndPlantProtein",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 6.6,
+      "priceHighCny": 12.0
+    },
+    "36": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 10.0,
+      "priceHighCny": 20.0
+    },
+    "37": {
+      "archetype": "readyToCook",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 27.3,
+      "priceHighCny": 45.0
+    },
+    "38": {
+      "archetype": "dairy",
+      "confidence": 0.85,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 4.0,
+      "priceHighCny": 8.2
+    },
+    "39": {
+      "archetype": "readyToCook",
+      "confidence": 0.75,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 16.5
+    },
+    "40": {
+      "archetype": "dairy",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 8.2,
+      "priceHighCny": 17.0
+    },
+    "41": {
+      "archetype": "readyToCook",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 27.3,
+      "priceHighCny": 45.0
+    },
+    "42": {
+      "archetype": "readyToCook",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 16.5,
+      "priceHighCny": 27.3
+    },
+    "43": {
+      "archetype": "readyToCook",
+      "confidence": 0.65,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 16.5,
+      "priceHighCny": 27.3
+    },
+    "44": {
+      "archetype": "readyToCook",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 27.3,
+      "priceHighCny": 45.0
+    },
+    "45": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "46": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.5,
+      "priceHighCny": 30.0
+    },
+    "47": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "48": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "49": {
+      "archetype": "meat",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 42.5,
+      "priceHighCny": 80.0
+    },
+    "50": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.95,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "51": {
+      "archetype": "readyToCook",
+      "confidence": 0.8,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 16.5
+    },
+    "52": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 10.0,
+      "priceHighCny": 20.0
+    },
+    "53": {
+      "archetype": "bakeryAndBreakfast",
+      "confidence": 0.8,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 9.1,
+      "priceHighCny": 16.5
+    },
+    "54": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 20.0,
+      "priceHighCny": 40.0
+    },
+    "55": {
+      "archetype": "readyToCook",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 16.5
+    },
+    "56": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "57": {
+      "archetype": "dairy",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 8.2,
+      "priceHighCny": 17.0
+    },
+    "58": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.75,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "59": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 20.0,
+      "priceHighCny": 40.0
+    },
+    "60": {
+      "archetype": "tofuAndPlantProtein",
+      "confidence": 0.8,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 2.0,
+      "priceHighCny": 3.6
+    },
+    "61": {
+      "archetype": "dairy",
+      "confidence": 0.75,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 4.0,
+      "priceHighCny": 8.2
+    },
+    "62": {
+      "archetype": "tofuAndPlantProtein",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 3.6,
+      "priceHighCny": 6.6
+    },
+    "63": {
+      "archetype": "other",
+      "confidence": 0.3,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 10.0,
+      "priceHighCny": 20.0
+    },
+    "64": {
+      "archetype": "dairy",
+      "confidence": 0.8,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 4.0,
+      "priceHighCny": 8.2
+    },
+    "65": {
+      "archetype": "readyToCook",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 27.3,
+      "priceHighCny": 45.0
+    },
+    "66": {
+      "archetype": "readyToCook",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 16.5
+    },
+    "67": {
+      "archetype": "readyToCook",
+      "confidence": 0.75,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 16.5
+    },
+    "68": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.85,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "69": {
+      "archetype": "readyToCook",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 10.0,
+      "priceHighCny": 16.5
+    },
+    "70": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "71": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "72": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "73": {
+      "archetype": "dairy",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 17.0,
+      "priceHighCny": 35.0
+    },
+    "74": {
+      "archetype": "other",
+      "confidence": 0.4,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "75": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "76": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.95,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "77": {
+      "archetype": "dairy",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 17.0,
+      "priceHighCny": 35.0
+    },
+    "78": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.9,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 3.0,
+      "priceHighCny": 7.1
+    },
+    "79": {
+      "archetype": "dairy",
+      "confidence": 0.7,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 4.0,
+      "priceHighCny": 8.2
+    },
+    "80": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.6,
+      "usedFallback": false,
+      "priceTier": "mid",
+      "priceLowCny": 7.1,
+      "priceHighCny": 16.9
+    },
+    "81": {
+      "archetype": "other",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "low",
+      "priceLowCny": 5.0,
+      "priceHighCny": 10.0
+    },
+    "82": {
+      "archetype": "fruitsAndVegetables",
+      "confidence": 0.5,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 16.9,
+      "priceHighCny": 40.0
+    },
+    "83": {
+      "archetype": "other",
+      "confidence": 0.3,
+      "usedFallback": false,
+      "priceTier": "high",
+      "priceLowCny": 20.0,
+      "priceHighCny": 40.0
+    }
+  }
+}

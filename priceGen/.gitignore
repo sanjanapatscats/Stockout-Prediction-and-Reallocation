@@ -4,9 +4,7 @@ utils/.env
 
 # data and generated outputs
 data/
-outputs/
-testData/
-testOutputs/
+outputs/pricedData.parquet
 
 # python
 __pycache__/
