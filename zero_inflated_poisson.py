@@ -16,7 +16,7 @@ outDir = "results"
 
 numCols = ["y_lag1", "y_lag7mean", "sales_lag1", "discount_pct", "holiday_flag", "activity_flag",
            "precpt", "avg_temperature", "avg_humidity", "avg_wind_level"]
-catCols = ["dow", "first_category_id"]
+catCols = ["dow", "first_category_id", "store_id"]   # store_id added so AIC matches the other models
 # zero part: which store x product x day rows are "never stocked out" days.
 # Keep it small: recent stockout history is the strongest signal.
 inflationCols = ["y_lag1", "y_lag7mean"]
