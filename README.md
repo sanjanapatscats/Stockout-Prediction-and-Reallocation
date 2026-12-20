@@ -5,6 +5,7 @@ dddm_Poiss3_real.ipynb: Contains the Poisson model used in the paper, both train
 
 
 Price Gen/
+
 The dataset has no price column and the categories are anonymized, so this pipeline creates a synthetic price for every SKU. An LLM labels each category with an archetype (dairy, meat, and so on) from its sales behavior, and then our code assigns the prices. These prices are synthetic and are meant to give a reasonable idea of revenue.
 
 File	What it does
