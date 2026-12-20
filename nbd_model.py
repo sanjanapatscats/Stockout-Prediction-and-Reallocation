@@ -2,13 +2,6 @@
 Negative Binomial (NBD) model for daily stockout hours (8:00-20:00), ALL stores in the city.
 One model is fit on every store x product in the city. Store dummies (store_id) let each
 store have its own baseline level of stockouts, the same way the Poisson notebook does it.
-
-Input:  data/city_<CITY_ID>.parquet  (made by load_data.py)
-Output: results/nbd_summary.txt          full model table
-        results/nbd_predictions_eval.csv  one row per store x product x eval day (used for allocation)
-        results/nbd_by_store.csv          how well the model does in each store
-        results/nbd_aic_bic.csv           AIC / BIC / log-likelihood for model comparison
-Run:    python nbd_model.py
 """
 import os
 import numpy as np

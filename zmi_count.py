@@ -1,4 +1,29 @@
 """
+Zero- and Max-Inflated count model (ZMI), with a Negative Binomial (ZMINB) or Poisson (ZMIP) count part.
+statsmodels has no such model, so it is written here. Nothing to run here; run_models.py imports it.
+
+Why: with the 6:00-22:00 window y runs 0..16 and the data has TWO spikes:
+  - lots of 0s   (the product never runs out that day)
+  - lots of 16s  (the product is out of stock the whole day)
+A ZINB only handles the first. This model handles both.
+
+How it works. Every store x product x day is one of three types:
+  1. "safe" day      -> 0 hours for sure                        (probability pi0)
+  2. "full-day" day  -> 16 hours for sure                       (probability piM)
+  3. "normal" day    -> hours come from a count distribution    (probability piC = 1 - pi0 - piM)
+pi0, piM, piC come from a 3-way logistic (multinomial logit) on the inflation features Z.
+The count part is a Negative Binomial (mean mu = exp(X b), dispersion alpha) or a Poisson.
+Because a day only has 16 hours, the count part is capped ("censored") at 16:
+P(count = 16) = P(count >= 16), so it never puts probability above 16.
+
+  P(y = 0)        = pi0 + piC * f(0)
+  P(y = 16)       = piM + piC * P(count >= 16)
+  P(y = k), 0<k<16 = piC * f(k)
+
+With full=False the full-day type is switched off, which gives an ordinary zero-inflated model
+(ZIP / ZINB), still capped at 16. We use this class for ZIP and ZINB too, so all four inflated models
+are fitted the same way.
+
 All parameters (both logistic parts, the count coefficients and alpha) are estimated together by
 maximum likelihood, with an exact gradient so it fits in a minute or two.
 """
@@ -84,13 +109,14 @@ class ZeroMaxInflated:
             G.append((pi[:, 2] * g_al / L)[:, None])
         return ll, np.hstack(G)
 
-    def fit(self, start, maxiter=2000):
+    def fit(self, start, maxiter=5000):
         def nll(p):
             ll, G = self.loglikeobs(p, grad=True)
             return -ll.sum(), -G.sum(axis=0)
         res = minimize(nll, start, jac=True, method="L-BFGS-B", options={"maxiter": maxiter})
         self.params = pd.Series(res.x, index=self.names)
         self.converged = bool(res.success)
+        self.message = str(res.message)
         self.llf = -res.fun
         self.nobs = len(self.y)
         self.aic = 2 * self.k - 2 * self.llf
@@ -132,7 +158,7 @@ class ZeroMaxInflated:
         kind = "Zero-and-full-day-inflated" if self.full else "Zero-inflated"
         head = (f"{kind} {'Negative Binomial' if self.dist == 'nb' else 'Poisson'}, capped at "
                 f"{self.M}\nobs = {self.nobs} | params = {self.k} | log-lik = {self.llf:.1f} | "
-                f"AIC = {self.aic:.1f} | BIC = {self.bic:.1f} | converged = {self.converged}\n")
+                f"AIC = {self.aic:.1f} | BIC = {self.bic:.1f} | converged = {self.converged} ({self.message})\n")
         if self.dist == "nb":
             head += f"alpha = {np.exp(self.params['log_alpha']):.4f}\n"
         return head + t.round(4).to_string()

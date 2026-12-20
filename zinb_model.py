@@ -3,11 +3,6 @@ Zero-Inflated Negative Binomial (ZINB) model for daily stockout hours (8:00-20:0
 Same setup as zero_inflated_poisson.py (same data, features, zero part and train/eval split),
 but the count part is Negative Binomial instead of Poisson, so it can handle overdispersion.
 Store dummies are included, same as nbd_model.py, so all stores in the city are in one model.
-
-Input:  data/city_<cityId>.parquet  (made by load_data.py, all stores in the city)
-Output: results/zinb_summary.txt, results/zinb_predictions_eval.csv,
-        results/zinb_by_store.csv, results/zinb_aic_bic.csv
-Run:    python zinb_model.py
 """
 import os
 import numpy as np

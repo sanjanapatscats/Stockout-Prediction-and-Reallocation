@@ -7,7 +7,7 @@ Dep. Variable:                      y   No. Observations:                45359
 Model:                        Poisson   Df Residuals:                    45307
 Method:                           MLE   Df Model:                           51
 Date:                Fri, 18 Dec 2026   Pseudo R-squ.:                  0.1146
-Time:                        16:28:53   Log-Likelihood:            -1.6316e+05
+Time:                        22:19:16   Log-Likelihood:            -1.6316e+05
 converged:                       True   LL-Null:                   -1.8427e+05
 Covariance Type:            nonrobust   LLR p-value:                     0.000
 ========================================================================================
@@ -74,7 +74,7 @@ Dep. Variable:                      y   No. Observations:                45359
 Model:               NegativeBinomial   Df Residuals:                    45307
 Method:                           MLE   Df Model:                           51
 Date:                Fri, 18 Dec 2026   Pseudo R-squ.:                 0.01553
-Time:                        16:28:54   Log-Likelihood:                -89441.
+Time:                        22:19:17   Log-Likelihood:                -89441.
 converged:                       True   LL-Null:                       -90852.
 Covariance Type:            nonrobust   LLR p-value:                     0.000
 ========================================================================================
@@ -137,7 +137,7 @@ alpha                    3.9644      0.040     98.394      0.000       3.885    
 
 ######## ZIP ########
 Zero-inflated Poisson, capped at 16
-obs = 45359 | params = 56 | log-lik = -80756.0 | AIC = 161624.1 | BIC = 162112.5 | converged = True
+obs = 45359 | params = 56 | log-lik = -80756.0 | AIC = 161624.1 | BIC = 162112.5 | converged = True (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
                         coef  std err        z   P>|z|
 zero_const            1.0307   0.0173  59.7301  0.0000
 zero_y_lag1          -0.0810   0.0025 -31.8109  0.0000
@@ -198,7 +198,7 @@ store_id_894          0.0290   0.0192   1.5129  0.1303
 
 ######## ZINB ########
 Zero-inflated Negative Binomial, capped at 16
-obs = 45359 | params = 57 | log-lik = -75927.4 | AIC = 151968.7 | BIC = 152465.9 | converged = True
+obs = 45359 | params = 57 | log-lik = -75927.4 | AIC = 151968.7 | BIC = 152465.9 | converged = True (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
 alpha = 0.2476
                         coef  std err        z   P>|z|
 zero_const            1.0035   0.0175  57.3627  0.0000
@@ -261,132 +261,132 @@ log_alpha            -1.3958   0.0204 -68.5403  0.0000
 
 ######## ZMIP ########
 Zero-and-full-day-inflated Poisson, capped at 16
-obs = 45359 | params = 60 | log-lik = -77645.0 | AIC = 155410.0 | BIC = 155933.4 | converged = False
+obs = 45359 | params = 60 | log-lik = -77640.9 | AIC = 155401.8 | BIC = 155925.2 | converged = True (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
                         coef  std err        z   P>|z|
-zero_const            1.0513   0.0175  60.0417  0.0000
-zero_y_lag1          -0.0633   0.0027 -23.6513  0.0000
-zero_y_lag7mean      -0.1662   0.0059 -28.1417  0.0000
-zero_full_lag7share   2.7263   0.1200  22.7261  0.0000
-full_const           -3.0527   0.0579 -52.7420  0.0000
-full_y_lag1           0.1202   0.0051  23.6913  0.0000
-full_y_lag7mean      -0.1168   0.0156  -7.5046  0.0000
-full_full_lag7share   5.8336   0.2321  25.1381  0.0000
-const                 2.0345   0.1394  14.5947  0.0000
-y_lag1                0.0038   0.0008   4.6962  0.0000
-y_lag7mean            0.0170   0.0015  11.7225  0.0000
-sales_lag1           -0.0197   0.0030  -6.5139  0.0000
-discount_pct          0.1955   0.0341   5.7361  0.0000
-holiday_flag          0.0745   0.0115   6.4772  0.0000
-activity_flag        -0.0317   0.0090  -3.5279  0.0004
-precpt                0.0121   0.0032   3.7359  0.0002
-avg_temperature      -0.0122   0.0022  -5.6789  0.0000
-avg_humidity         -0.0040   0.0013  -3.0462  0.0023
-avg_wind_level        0.0284   0.0136   2.0848  0.0371
-dow_1                 0.0347   0.0117   2.9720  0.0030
-dow_2                -0.0182   0.0121  -1.5060  0.1321
-dow_3                -0.0254   0.0126  -2.0183  0.0436
-dow_4                 0.0110   0.0120   0.9165  0.3594
-dow_5                -0.0006   0.0163  -0.0339  0.9730
-dow_6                 0.0367   0.0150   2.4422  0.0146
-first_category_id_10  0.1913   0.0567   3.3733  0.0007
-first_category_id_15  0.1525   0.0586   2.6046  0.0092
-first_category_id_16  0.0829   0.0549   1.5102  0.1310
-first_category_id_17  0.1353   0.0759   1.7833  0.0745
-first_category_id_18  0.1576   0.0553   2.8511  0.0044
-first_category_id_20  0.1036   0.0560   1.8485  0.0645
-first_category_id_21  0.0866   0.0567   1.5284  0.1264
-first_category_id_22  0.0888   0.0762   1.1662  0.2435
-first_category_id_24  0.1147   0.0578   1.9827  0.0474
-first_category_id_25  0.0708   0.0621   1.1401  0.2542
-first_category_id_26  0.3363   0.1537   2.1882  0.0287
-first_category_id_27  0.2428   0.0878   2.7646  0.0057
-first_category_id_28  0.1068   0.0571   1.8695  0.0616
-first_category_id_29  0.0308   0.0550   0.5604  0.5752
-first_category_id_3   0.0790   0.1219   0.6485  0.5167
-first_category_id_30  0.1064   0.0587   1.8130  0.0698
-first_category_id_31  0.1615   0.0558   2.8953  0.0038
-first_category_id_4   0.0997   0.0550   1.8132  0.0698
-first_category_id_5   0.2199   0.0604   3.6405  0.0003
-first_category_id_7   0.1232   0.0573   2.1491  0.0316
-first_category_id_8   0.1720   0.0569   3.0222  0.0025
-store_id_16           0.0661   0.0205   3.2188  0.0013
-store_id_17           0.0216   0.0167   1.2956  0.1951
-store_id_272          0.0397   0.0193   2.0570  0.0397
-store_id_427          0.0716   0.0206   3.4806  0.0005
-store_id_49           0.0870   0.0232   3.7562  0.0002
-store_id_5            0.0395   0.0182   2.1673  0.0302
-store_id_50           0.0475   0.0226   2.1055  0.0352
-store_id_6            0.0943   0.0199   4.7428  0.0000
-store_id_7            0.0894   0.0217   4.1203  0.0000
-store_id_733          0.0539   0.0211   2.5552  0.0106
-store_id_734          0.0961   0.0203   4.7355  0.0000
-store_id_743          0.0957   0.0202   4.7279  0.0000
-store_id_749          0.0927   0.0209   4.4293  0.0000
-store_id_894          0.0618   0.0217   2.8510  0.0044
+zero_const            1.0663   0.0176  60.7048  0.0000
+zero_y_lag1          -0.0626   0.0027 -23.3399  0.0000
+zero_y_lag7mean      -0.1759   0.0059 -29.6853  0.0000
+zero_full_lag7share   3.0688   0.1212  25.3170  0.0000
+full_const           -2.9882   0.0574 -52.0251  0.0000
+full_y_lag1           0.1189   0.0051  23.4615  0.0000
+full_y_lag7mean      -0.1391   0.0159  -8.7728  0.0000
+full_full_lag7share   6.3303   0.2382  26.5788  0.0000
+const                 1.9657   0.1396  14.0819  0.0000
+y_lag1                0.0038   0.0008   4.7353  0.0000
+y_lag7mean            0.0171   0.0014  11.7661  0.0000
+sales_lag1           -0.0191   0.0030  -6.3283  0.0000
+discount_pct          0.1765   0.0341   5.1742  0.0000
+holiday_flag          0.0727   0.0115   6.3199  0.0000
+activity_flag        -0.0280   0.0090  -3.1132  0.0019
+precpt                0.0117   0.0032   3.6196  0.0003
+avg_temperature      -0.0118   0.0022  -5.4737  0.0000
+avg_humidity         -0.0037   0.0013  -2.7881  0.0053
+avg_wind_level        0.0323   0.0136   2.3758  0.0175
+dow_1                 0.0350   0.0117   2.9957  0.0027
+dow_2                -0.0160   0.0121  -1.3212  0.1865
+dow_3                -0.0232   0.0126  -1.8454  0.0650
+dow_4                 0.0130   0.0120   1.0801  0.2801
+dow_5                 0.0028   0.0163   0.1709  0.8643
+dow_6                 0.0388   0.0150   2.5817  0.0098
+first_category_id_10  0.2070   0.0571   3.6223  0.0003
+first_category_id_15  0.1706   0.0590   2.8928  0.0038
+first_category_id_16  0.1009   0.0553   1.8224  0.0684
+first_category_id_17  0.1609   0.0761   2.1153  0.0344
+first_category_id_18  0.1735   0.0557   3.1134  0.0018
+first_category_id_20  0.1238   0.0565   2.1916  0.0284
+first_category_id_21  0.1063   0.0571   1.8623  0.0626
+first_category_id_22  0.1071   0.0765   1.4009  0.1612
+first_category_id_24  0.1332   0.0583   2.2863  0.0222
+first_category_id_25  0.0799   0.0626   1.2772  0.2015
+first_category_id_26  0.2812   0.1488   1.8904  0.0587
+first_category_id_27  0.1622   0.0905   1.7914  0.0732
+first_category_id_28  0.1269   0.0575   2.2045  0.0275
+first_category_id_29  0.0479   0.0555   0.8632  0.3880
+first_category_id_3   0.1480   0.1199   1.2342  0.2171
+first_category_id_30  0.1240   0.0591   2.0976  0.0359
+first_category_id_31  0.1800   0.0562   3.2022  0.0014
+first_category_id_4   0.1172   0.0554   2.1137  0.0345
+first_category_id_5   0.2331   0.0608   3.8335  0.0001
+first_category_id_7   0.1427   0.0578   2.4703  0.0135
+first_category_id_8   0.1887   0.0574   3.2887  0.0010
+store_id_16           0.0712   0.0206   3.4654  0.0005
+store_id_17           0.0266   0.0167   1.5931  0.1111
+store_id_272          0.0455   0.0193   2.3550  0.0185
+store_id_427          0.0758   0.0206   3.6861  0.0002
+store_id_49           0.0909   0.0232   3.9224  0.0001
+store_id_5            0.0442   0.0183   2.4196  0.0155
+store_id_50           0.0534   0.0226   2.3649  0.0180
+store_id_6            0.0979   0.0199   4.9201  0.0000
+store_id_7            0.0945   0.0217   4.3527  0.0000
+store_id_733          0.0572   0.0211   2.7119  0.0067
+store_id_734          0.1010   0.0203   4.9740  0.0000
+store_id_743          0.1001   0.0203   4.9414  0.0000
+store_id_749          0.0952   0.0209   4.5424  0.0000
+store_id_894          0.0676   0.0217   3.1201  0.0018
 
 ######## ZMINB ########
 Zero-and-full-day-inflated Negative Binomial, capped at 16
-obs = 45359 | params = 61 | log-lik = -75929.7 | AIC = 151981.5 | BIC = 152513.5 | converged = True
-alpha = 0.2466
-                        coef   std err        z   P>|z|
-zero_const            1.0015    0.0175  57.2573  0.0000
-zero_y_lag1          -0.0803    0.0026 -31.1798  0.0000
-zero_y_lag7mean      -0.1559    0.0059 -26.4549  0.0000
-zero_full_lag7share   1.4178    0.1048  13.5268  0.0000
-full_const           -5.0609    0.3701 -13.6751  0.0000
-full_y_lag1          -2.2307       NaN      NaN     NaN
-full_y_lag7mean      -3.2080    1.8316  -1.7514  0.0799
-full_full_lag7share   0.0139  466.6798   0.0000  1.0000
-const                 1.7865    0.2155   8.2900  0.0000
-y_lag1                0.0289    0.0012  24.7328  0.0000
-y_lag7mean            0.0346    0.0020  17.1044  0.0000
-sales_lag1           -0.0125    0.0047  -2.6551  0.0079
-discount_pct         -0.2601    0.0532  -4.8893  0.0000
-holiday_flag          0.0829    0.0173   4.7884  0.0000
-activity_flag         0.0068    0.0141   0.4835  0.6288
-precpt                0.0136    0.0050   2.7198  0.0065
-avg_temperature      -0.0079    0.0033  -2.3883  0.0169
-avg_humidity         -0.0013    0.0020  -0.6349  0.5255
-avg_wind_level        0.0041    0.0209   0.1962  0.8444
-dow_1                 0.0652    0.0178   3.6588  0.0003
-dow_2                 0.0001    0.0184   0.0032  0.9975
-dow_3                 0.0036    0.0190   0.1874  0.8514
-dow_4                 0.0263    0.0183   1.4372  0.1507
-dow_5                -0.0124    0.0249  -0.4973  0.6190
-dow_6                 0.0290    0.0228   1.2733  0.2029
-first_category_id_10  0.2954    0.0902   3.2752  0.0011
-first_category_id_15 -0.0182    0.0941  -0.1938  0.8464
-first_category_id_16 -0.0663    0.0879  -0.7542  0.4507
-first_category_id_17  0.1134    0.1211   0.9363  0.3491
-first_category_id_18  0.0508    0.0886   0.5739  0.5661
-first_category_id_20  0.2893    0.0891   3.2483  0.0012
-first_category_id_21  0.0628    0.0905   0.6942  0.4875
-first_category_id_22  0.0382    0.1189   0.3214  0.7479
-first_category_id_24  0.0354    0.0924   0.3834  0.7015
-first_category_id_25 -0.0338    0.0992  -0.3403  0.7336
-first_category_id_26  0.6183    0.1916   3.2264  0.0013
-first_category_id_27  0.0542    0.1437   0.3775  0.7058
-first_category_id_28  0.5878    0.0897   6.5561  0.0000
-first_category_id_29 -0.1753    0.0881  -1.9896  0.0466
-first_category_id_3   0.2270    0.1857   1.2220  0.2217
-first_category_id_30  0.0590    0.0936   0.6300  0.5287
-first_category_id_31  0.1022    0.0892   1.1458  0.2519
-first_category_id_4   0.1684    0.0878   1.9166  0.0553
-first_category_id_5   0.6136    0.0931   6.5940  0.0000
-first_category_id_7   0.0299    0.0918   0.3256  0.7447
-first_category_id_8   0.0518    0.0913   0.5672  0.5706
-store_id_16           0.0637    0.0314   2.0274  0.0426
-store_id_17           0.0648    0.0255   2.5371  0.0112
-store_id_272          0.0449    0.0297   1.5131  0.1303
-store_id_427          0.0650    0.0314   2.0672  0.0387
-store_id_49           0.0943    0.0353   2.6715  0.0076
-store_id_5            0.0571    0.0280   2.0356  0.0418
-store_id_50           0.0428    0.0347   1.2340  0.2172
-store_id_6            0.0912    0.0306   2.9802  0.0029
-store_id_7            0.0877    0.0334   2.6241  0.0087
-store_id_733          0.0862    0.0320   2.6957  0.0070
-store_id_734          0.1029    0.0311   3.3044  0.0010
-store_id_743          0.1201    0.0311   3.8655  0.0001
-store_id_749          0.0859    0.0323   2.6599  0.0078
-store_id_894          0.0414    0.0332   1.2473  0.2123
-log_alpha            -1.4000    0.0204 -68.7453  0.0000
+obs = 45359 | params = 61 | log-lik = -75922.0 | AIC = 151965.9 | BIC = 152498.0 | converged = True (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH)
+alpha = 0.2470
+                         coef       std err        z   P>|z|
+zero_const             1.0017  1.750000e-02  57.2891  0.0000
+zero_y_lag1           -0.0804  2.600000e-03 -31.1923  0.0000
+zero_y_lag7mean       -0.1571  5.900000e-03 -26.6645  0.0000
+zero_full_lag7share    1.4692  1.047000e-01  14.0307  0.0000
+full_const            -8.1986  1.904500e+00  -4.3048  0.0000
+full_y_lag1           -5.4248           NaN      NaN     NaN
+full_y_lag7mean      -11.2150  7.057450e+01  -0.1589  0.8737
+full_full_lag7share    0.1164  2.576911e+07   0.0000  1.0000
+const                  1.8137  2.154000e-01   8.4187  0.0000
+y_lag1                 0.0290  1.200000e-03  24.8130  0.0000
+y_lag7mean             0.0344  2.000000e-03  17.0120  0.0000
+sales_lag1            -0.0122  4.700000e-03  -2.5937  0.0095
+discount_pct          -0.2758  5.320000e-02  -5.1892  0.0000
+holiday_flag           0.0867  1.730000e-02   5.0013  0.0000
+activity_flag          0.0112  1.410000e-02   0.7923  0.4282
+precpt                 0.0141  5.000000e-03   2.8201  0.0048
+avg_temperature       -0.0084  3.300000e-03  -2.5197  0.0117
+avg_humidity          -0.0016  2.000000e-03  -0.7875  0.4310
+avg_wind_level         0.0032  2.090000e-02   0.1512  0.8798
+dow_1                  0.0630  1.780000e-02   3.5348  0.0004
+dow_2                 -0.0032  1.840000e-02  -0.1750  0.8611
+dow_3                  0.0009  1.900000e-02   0.0467  0.9628
+dow_4                  0.0236  1.830000e-02   1.2929  0.1960
+dow_5                 -0.0180  2.490000e-02  -0.7206  0.4712
+dow_6                  0.0240  2.280000e-02   1.0529  0.2924
+first_category_id_10   0.3106  9.020000e-02   3.4451  0.0006
+first_category_id_15  -0.0088  9.410000e-02  -0.0935  0.9255
+first_category_id_16  -0.0549  8.790000e-02  -0.6246  0.5322
+first_category_id_17   0.0976  1.210000e-01   0.8070  0.4197
+first_category_id_18   0.0637  8.850000e-02   0.7199  0.4716
+first_category_id_20   0.3004  8.900000e-02   3.3750  0.0007
+first_category_id_21   0.0744  9.050000e-02   0.8221  0.4110
+first_category_id_22   0.0684  1.190000e-01   0.5752  0.5651
+first_category_id_24   0.0475  9.240000e-02   0.5142  0.6071
+first_category_id_25  -0.0314  9.920000e-02  -0.3170  0.7512
+first_category_id_26   0.6231  1.915000e-01   3.2532  0.0011
+first_category_id_27   0.0696  1.438000e-01   0.4841  0.6283
+first_category_id_28   0.5983  8.960000e-02   6.6742  0.0000
+first_category_id_29  -0.1662  8.810000e-02  -1.8872  0.0591
+first_category_id_3    0.2134  1.852000e-01   1.1526  0.2491
+first_category_id_30   0.0671  9.360000e-02   0.7168  0.4735
+first_category_id_31   0.1121  8.920000e-02   1.2564  0.2090
+first_category_id_4    0.1808  8.780000e-02   2.0592  0.0395
+first_category_id_5    0.6165  9.300000e-02   6.6282  0.0000
+first_category_id_7    0.0432  9.170000e-02   0.4706  0.6379
+first_category_id_8    0.0627  9.130000e-02   0.6864  0.4924
+store_id_16            0.0623  3.140000e-02   1.9807  0.0476
+store_id_17            0.0604  2.550000e-02   2.3640  0.0181
+store_id_272           0.0417  2.970000e-02   1.4035  0.1605
+store_id_427           0.0641  3.140000e-02   2.0407  0.0413
+store_id_49            0.0931  3.530000e-02   2.6351  0.0084
+store_id_5             0.0540  2.800000e-02   1.9245  0.0543
+store_id_50            0.0404  3.470000e-02   1.1654  0.2438
+store_id_6             0.0896  3.060000e-02   2.9256  0.0034
+store_id_7             0.0869  3.340000e-02   2.6012  0.0093
+store_id_733           0.0834  3.200000e-02   2.6050  0.0092
+store_id_734           0.1004  3.110000e-02   3.2236  0.0013
+store_id_743           0.1183  3.110000e-02   3.8073  0.0001
+store_id_749           0.0840  3.230000e-02   2.5971  0.0094
+store_id_894           0.0401  3.320000e-02   1.2081  0.2270
+log_alpha             -1.3983  2.030000e-02 -68.7351  0.0000

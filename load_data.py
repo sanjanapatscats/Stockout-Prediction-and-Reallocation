@@ -5,9 +5,9 @@ This is the same window as the dataset's own column stock_hour6_22_cnt, and the 
 import os
 import numpy as np
 import pandas as pd
- 
-CITY_ID = 5                 # city chosen by median size
-OPEN_HR, CLOSE_HR = 8, 20   # we count stockout hours from 8:00 to 20:00 -> y is 0..12
+
+CITIES = [5, 14]            # 5 = training city (median size), 14 = second city used as a test set
+OPEN_HR, CLOSE_HR = 6, 22   # hours 6..21 -> 16 hours, so y is 0..16
 OUT_DIR = "data"
 
 HF_PATH = "hf://datasets/Dingdong-Inc/FreshRetailNet-50K/"

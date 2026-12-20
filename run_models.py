@@ -1,4 +1,18 @@
 """
+Fit all six count models on the same setup and compare them.
+
+  Poisson, NBD                     plain count models (statsmodels)
+  ZIP, ZINB                        zero-inflated                    (zmi_count.py, full-day part off)
+  ZMIP, ZMINB                      zero- AND full-day-inflated      (zmi_count.py)
+The four inflated models cap the count at 16 hours, as the data does. The plain Poisson / NBD do not,
+so they waste some probability on impossible values above 16; that is part of what we compare.
+
+Target: stockout hours between 6:00 and 22:00 (0..16).
+Run one split, or all three:
+    python run_models.py official      # dataset's 90 train / 7 test days
+    python run_models.py 70-30         # first 70% of days train, last 30% test
+    python run_models.py city14        # train on city 5, test on city 14
+    python run_models.py all
 Output per split, in results/<split>/:
     model_comparison.csv   one row per model: AIC, BIC, test log-likelihood, MAE, RMSE, zero and full-day shares
     summaries.txt          full coefficient tables
@@ -44,8 +58,14 @@ def fit_all(y, X, Z):
     print("fitting ZIP, ZINB, ZMIP, ZMINB (a few minutes) ...", flush=True)
     fits["ZIP"] = ZeroMaxInflated(y, X, Z, M, "poisson", full=False).fit(np.r_[np.zeros(kz), pois])
     fits["ZINB"] = ZeroMaxInflated(y, X, Z, M, "nb", full=False).fit(np.r_[np.zeros(kz), nb_start])
-    fits["ZMIP"] = ZeroMaxInflated(y, X, Z, M, "poisson").fit(np.r_[np.zeros(kz), full0, pois])
-    fits["ZMINB"] = ZeroMaxInflated(y, X, Z, M, "nb").fit(np.r_[np.zeros(kz), full0, nb_start])
+    # ZMIP / ZMINB contain ZIP / ZINB as a special case (full-day probability = 0), so we start them
+    # from the ZIP / ZINB answer. We try two starting points for the full-day part (tiny and ~ the
+    # observed share) and keep the better fit, so the bigger model can never end up worse than the smaller one.
+    for big, small, dist in (("ZMIP", "ZIP", "poisson"), ("ZMINB", "ZINB", "nb")):
+        p = fits[small].params.values
+        tries = [ZeroMaxInflated(y, X, Z, M, dist).fit(np.r_[p[:kz], f0, p[kz:]])
+                 for f0 in (np.r_[-8.0, np.zeros(kz - 1)], full0)]
+        fits[big] = max(tries, key=lambda t: t.llf)
     return fits
 
 

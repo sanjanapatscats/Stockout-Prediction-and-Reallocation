@@ -1,4 +1,7 @@
 """
+Shared setup used by every model: read the data, build the features, make the train/test split.
+Nothing to run here; run_models.py imports it.
+
 Three splits:
   official : the dataset's own split, 90 train days + 7 test days (city 5)
   70-30    : first 70% of city 5's days for training, last 30% for testing (split by DATE, not by row,
