@@ -1,6 +1,12 @@
 """
 Figure for the report: share of test rows at each number of stockout hours (0..16),
 actual vs predicted by the three negative binomial models (NBD, ZINB, zero-and-16-inflated NB).
+
+Run from the same folder as run_models.py (it uses setup_data.py, zmi_count.py and data/):
+    python plot_nb_dist.py            # 70-30 split (same split as the ZIP section's Figure 2)
+    python plot_nb_dist.py city14     # train city 5, test city 14
+Takes about 3-5 minutes (it refits the three models).
+Output: results/<split>/nb_distribution.png
 """
 import os
 import sys
