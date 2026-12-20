@@ -1,16 +1,29 @@
 # Stockout-Prediction-and-Reallocation
 
+## Data
+load_data.py : Downloads FreshRetailNet-50K from Hugging Face, keeps city 5 (training) and city 14 (second test set) and builds the target y (stockout hours from 6:00 to 22:00, so 0 to 16) and lam_day (average sales per in-stock hour). Saves data/city_5.parquet and data/city_14.parquet. 
+
 ## Poisson Model
 dddm_Poiss2.ipynb: Shows experimentation with variations of the Poisson models. Specifically investigating whether using products as dummy variables would be effective
 
 dddm_Poiss3_real.ipynb: Contains the Poisson model used in the paper, both training and testing. It also includes the Poission variants that were trained on the data with 0's and 16's removed
 
 ## Zero Inflated Poisson Model
-load_data.py	: Downloads FreshRetailNet-50K from Hugging Face, keeps city 5, and builds the target y (stockout hours from 6:00 to 22:00) and lam_day (average sales per in-stock hour, used later for lost units). Saves data/city_5.parquet, one row per store, product and day. This is the training city.
 
 load_data_city_14.py	: The same as load_data.py, but for city 14. Saves data/city_14.parquet. It's used only as a second test set and is never used for fitting. It also checks that y matches the dataset's own stock_hour6_22_cnt column.
 
 zero_inflated_poisson.py	: Fits and compares three models on city 5, then tests them on the held-out days and on city 14 (details below).
+
+## Negative Binomnial and Zero Inflated NB Models
+setup_data.py : Shared setup for the count models. Builds the features (all from yesterday or earlier) and the three train/test splits: official (90/7 days), 70/30 by date, and train on city 5 / test on city 14. Imported by the scripts below, not run on its own.
+
+zmi_count.py : Our own zero- and full-day-inflated count model (ZMIP / ZMINB), capped at 16 hours. With the full-day part turned off it gives ZIP / ZINB. Imported by run_models.py.
+
+run_models.py : Fits Poisson, NBD, ZIP, ZINB, ZMIP and ZMINB on the same setup and compares them by AIC, BIC, test log-likelihood, MAE and RMSE. Run: python run_models.py all (or official / 70-30 / city14). Saves results/<split>/model_comparison.csv, summaries.txt and predictions_test.csv. ZINB is the final model.
+
+plot_nb_dist.py : Plots the actual vs predicted distribution of stockout hours for the NB models (results/<split>/nb_distribution.png), used as a figure in the report.
+
+results/ : Output of run_models.py and plot_nb_dist.py for each split (official, 70-30, city14).
 
 ## Price Gen
 
