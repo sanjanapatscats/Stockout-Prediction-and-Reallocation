@@ -3,6 +3,11 @@ dddm_Poiss2.ipynb: Shows experimentation with variations of the Poisson models. 
 
 dddm_Poiss3_real.ipynb: Contains the Poisson model used in the paper, both training and testing. It also includes the Poission variants that were trained on the data with 0's and 16's removed
 
+load_data.py	: Downloads FreshRetailNet-50K from Hugging Face, keeps city 5, and builds the target y (stockout hours from 6:00 to 22:00) and lam_day (average sales per in-stock hour, used later for lost units). Saves data/city_5.parquet, one row per store, product and day. This is the training city.
+
+load_data_city_14.py	: The same as load_data.py, but for city 14. Saves data/city_14.parquet. It's used only as a second test set and is never used for fitting. It also checks that y matches the dataset's own stock_hour6_22_cnt column.
+
+zero_inflated_poisson.py	: Fits and compares three models on city 5, then tests them on the held-out days and on city 14 (details below).
 
 Price Gen/
 
@@ -36,8 +41,3 @@ utils/.env.example :	A template for utils/.env. Copy it, rename it to .env and a
 environment.yml	The conda environment (freshRetailPricing) used to run the pipeline.
 
 
-load_data.py	: Downloads FreshRetailNet-50K from Hugging Face, keeps city 5, and builds the target y (stockout hours from 6:00 to 22:00) and lam_day (average sales per in-stock hour, used later for lost units). Saves data/city_5.parquet, one row per store, product and day. This is the training city.
-
-load_data_city_14.py	: The same as load_data.py, but for city 14. Saves data/city_14.parquet. It's used only as a second test set and is never used for fitting. It also checks that y matches the dataset's own stock_hour6_22_cnt column.
-
-zero_inflated_poisson.py	: Fits and compares three models on city 5, then tests them on the held-out days and on city 14 (details below).
