@@ -1,18 +1,18 @@
 # Stockout-Prediction-and-Reallocation
 
-##Poisson Model
+## Poisson Model
 dddm_Poiss2.ipynb: Shows experimentation with variations of the Poisson models. Specifically investigating whether using products as dummy variables would be effective
 
 dddm_Poiss3_real.ipynb: Contains the Poisson model used in the paper, both training and testing. It also includes the Poission variants that were trained on the data with 0's and 16's removed
 
-##Zero Inflated Poisson Model
+## Zero Inflated Poisson Model
 load_data.py	: Downloads FreshRetailNet-50K from Hugging Face, keeps city 5, and builds the target y (stockout hours from 6:00 to 22:00) and lam_day (average sales per in-stock hour, used later for lost units). Saves data/city_5.parquet, one row per store, product and day. This is the training city.
 
 load_data_city_14.py	: The same as load_data.py, but for city 14. Saves data/city_14.parquet. It's used only as a second test set and is never used for fitting. It also checks that y matches the dataset's own stock_hour6_22_cnt column.
 
 zero_inflated_poisson.py	: Fits and compares three models on city 5, then tests them on the held-out days and on city 14 (details below).
 
-##Price Gen
+## Price Gen
 
 The dataset has no price column and the categories are anonymized, so this pipeline creates a synthetic price for every SKU. An LLM labels each category with an archetype (dairy, meat, and so on) from its sales behavior, and then our code assigns the prices. These prices are synthetic and are meant to give a reasonable idea of revenue.
 
